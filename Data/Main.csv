@@ -1,0 +1,228 @@
+MSite ,CODE,Location,DRY ,Gender ,Age ,Occupation ,Educationa,ID,GCS,BH,DS,DSType,DA,DAType,DP,DC,AT,CDG,LAD,EN,ST,RC,ALA,HL,RS,HLC
+CH,66,Norwood,> 20,Male,> 55,Estate worker,Primary education,4,No,Yes,No,,No,,No,No,Yes,No,No,No,No,Yes,Yes,Yes,No,No
+CH,70,Norwood,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes
+CH,278,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes
+CH,277,Norwood,> 20,Female,26 - 35,Estate worker,Secondary education,2,Yes,No,Yes,Dog,No,,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes
+CH,68,Norwood,> 20,Female,46 - 55,Estate worker,Primary education,2,No,No,No,,No,,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,171,Norwood,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,169,Norwood,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Goat",Yes,Dog,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,170,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,Yes,No,No,,No,,No,No,No,No,No,No,No,No,No,No,No,Yes
+CH,272,Norwood,> 20,Male,46 - 55,Estate worker,Primary education,4,No,No,Yes,Dog,No,,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes,No,No
+CH,174,Norwood,> 20,Male,> 55,Estate worker,Secondary education,2,No,No,Yes,"Dog, Chicken",No,,No,Yes,No,No,No,No,Yes,No,No,Yes,No,Yes
+CH,190,Norwood,> 20,Male,36 - 45,Estate worker,Primary education,2,No,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,172,Norwood,> 20,Male,> 55,Estate worker,Secondary education,1,Yes,Yes,No,,No,,No,No,No,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,175,Norwood,> 20,Male,26 - 35,Estate worker,No formal education,4,Yes,Yes,No,,No,,No,No,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes
+CH,183,Norwood,> 20,Female,> 55,Laborer,No formal education,4,No,Yes,Yes,Dog,Yes,Dog,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,182,Norwood,> 20,Male,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,Dog,Yes,Dog,No,No,No,No,No,Yes,No,No,No,Yes,No,Yes
+CH,280,Norwood,> 20,Male,36 - 45,Estate worker,Secondary education,2,No,No,Yes,Dog,Yes,Dog,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,281,Norwood,> 20,Female,> 55,Estate worker,Primary education,1,No,Yes,No,,No,,No,No,Yes,No,No,Yes,No,Yes,No,No,No,Yes
+CH,282,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,No,Yes,No,,No,,No,No,No,No,No,No,Yes,No,No,Yes,No,Yes
+CH,279,Norwood,< 10,Female,26 - 35,Estate worker,Primary education,2,No,No,Yes,Dog,No,,No,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,62,Norwood,> 20,Female,> 55,Estate worker,Primary education,3,Yes,Yes,Yes,"Dog, Chicken",No,,No,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,69,Norwood,10 to 20,Female,26 - 35,Estate worker,Primary education,4,Yes,Yes,Yes,,No,,No,No,No,Yes,No,No,No,Yes,No,No,No,Yes
+CH,168,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,No,No,,No,,No,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,189,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,No,,No,,No,No,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CH,173,Norwood,> 20,Male,18 - 25,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,180,Norwood,< 10,Male,36 - 45,Estate worker,Secondary education,4,No,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,No,No,No,Yes,No,No,Yes,Yes,Yes
+CH,275,Norwood,10 to 20,Male,18 - 25,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,No,No,No,Yes,Yes,No,No,Yes,Yes,Yes
+CH,274,Norwood,> 20,Male,26 - 35,Estate worker,Secondary education,2,No,Yes,Yes,Chicken,Yes,Dog,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes
+CH,273,Norwood,> 20,Male,46 - 55,Estate worker,Primary education,4,No,No,Yes,Dog,No,,No,Yes,No,No,No,No,No,Yes,No,Yes,Yes,No
+CH,176,Norwood,> 20,Male,18 - 25,Estate worker,Secondary education,4,Yes,Yes,Yes,"Chicken, Cattle",Yes,Dog,Yes,No,No,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CH,179,Norwood,10 to 20,Male,18 - 25,Estate worker,Secondary education,4,No,Yes,No,,No,,No,No,No,No,No,No,No,No,No,Yes,No,No
+CH,181,Norwood,> 20,Male,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken, Cattle",Yes,Dog,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CH,177,Norwood,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,No,No,No,Yes,Yes,No,No,Yes,No,No
+CH,195,Norwood,> 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,Yes
+CH,271,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,No,No,Yes,"Chicken, Goat",No,,No,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,200,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,Yes,Yes,Yes,"Chicken, Goat",No,,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,204,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken",No,,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,283,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,Yes,Yes,Yes,Chicken,No,,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,198,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,No,No,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,293,Norwood,< 10,Female,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,,Yes,,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,286,Norwood,> 20,Female,46 - 55,Estate worker,Primary education,3,Yes,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,206,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,1,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes
+CH,186,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,Yes,Yes,Yes,Chicken,No,,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,197,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,No,No,No,,No,,No,No,Yes,No,No,No,No,Yes,No,Yes,No,Yes
+CH,192,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,3,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,292,Norwood,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken, Goat",Yes,Dog,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes
+CH,289,Norwood,> 20,Female,36 - 45,Estate worker,Primary education,4,No,No,Yes,Dog,Yes,Dog,No,No,No,No,No,No,Yes,No,No,Yes,No,No
+CH,205,Norwood,< 10,Female,26 - 35,Estate worker,Secondary education,4,No,No,Yes,Dog,Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No
+CH,194,Norwood,10 to 20,Female,36 - 45,Estate worker,Secondary education,3,Yes,Yes,Yes,"Dog, Chicken",Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,288,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,Yes,Yes,Yes,"Dog, Chicken",Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,199,Norwood,10 to 20,Female,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken",Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,188,Norwood,> 20,Female,36 - 45,Laborer,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes
+CH,207,Norwood,> 20,Female,> 55,Estate worker,Primary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,193,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes
+CH,191,Norwood,> 20,Female,36 - 45,Laborer,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes
+CH,301,Norwood,10 to 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,300,Norwood,> 20,Female,26 - 35,Estate worker,Primary education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,284,Norwood,> 20,Female,> 55,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,291,Norwood,10 to 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,299,Norwood,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,298,Norwood,> 20,Female,36 - 45,Estate worker,Primary education,4,No,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,297,Norwood,> 20,Female,46 - 55,Estate worker,Secondary education,2,No,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,296,Norwood,> 20,Female,> 55,Estate worker,Primary education,2,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,295,Norwood,> 20,Female,46 - 55,Estate worker,Secondary education,2,Yes,Yes,Yes,"Dog, Goat",No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,294,Norwood,> 20,Female,36 - 45,Estate worker,Primary education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,196,Norwood,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes
+CH,185,Norwood,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,187,Norwood,> 20,Female,> 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes
+CH,63,Norwood,> 20,Male,26 - 35,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes
+CH,236,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,252,Dik Oya,< 10,Male,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes
+CH,249,Dik Oya,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken, Goat",No,,No,Yes,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,232,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,2,Yes,No,Yes,Chicken,No,,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes
+CH,225,Dik Oya,> 20,Female,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,223,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,2,Yes,Yes,Yes,Dog,No,,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No
+CH,228,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,2,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,229,Dik Oya,10 to 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,No,No,Yes
+CH,201,Dik Oya,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken",No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,224,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,No,No,No
+CH,242,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No
+CH,222,Dik Oya,> 20,Male,46 - 55,Estate worker,Secondary education,2,Yes,Yes,No,,No,,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes
+CH,203,Dik Oya,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,221,Dik Oya,> 20,Male,36 - 45,Estate worker,No formal education,4,Yes,No,No,,No,,No,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes
+CH,238,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,No,Yes,Yes,,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,239,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,220,Dik Oya,> 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,241,Dik Oya,> 20,Female,> 55,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,233,Dik Oya,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,No,Yes,Chicken,No,,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+CH,226,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No
+CH,237,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,235,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,234,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No
+CH,202,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken",No,,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No
+CH,270,Dik Oya,> 20,Male,36 - 45,Estate worker,No formal education,2,Yes,Yes,Yes,Chicken,No,,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,257,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+CH,219,Dik Oya,> 20,Female,46 - 55,Estate worker,Primary education,4,Yes,Yes,Yes,"Dog, Chicken",No,,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,258,Dik Oya,10 to 20,Female,46 - 55,Estate worker,Primary education,4,Yes,Yes,Yes,"Dog, Chicken",No,,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+CH,230,Dik Oya,10 to 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,231,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,212,Dik Oya,> 20,Female,> 55,Estate worker,Secondary education,3,Yes,Yes,Yes,Other,No,,Yes,No,No,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,243,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No,Yes
+CH,254,Dik Oya,10 to 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes
+CH,268,Dik Oya,> 20,Female,36 - 45,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,Yes,Dog,No,No,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes
+CH,218,Dik Oya,10 to 20,Female,26 - 35,Estate worker,No formal education,4,Yes,Yes,Yes,"Dog, Goat",No,,Yes,No,Yes,No,No,No,No,Yes,No,No,No,No
+CH,253,Dik Oya,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes
+CH,255,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No
+CH,256,Dik Oya,> 20,Male,46 - 55,Estate worker,Primary education,3,Yes,Yes,Yes,Goat,No,,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes
+CH,216,Dik Oya,> 20,Female,> 55,Estate worker,Primary education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes
+CH,269,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+CH,262,Dik Oya,> 20,Female,36 - 45,Estate worker,No formal education,4,No,No,Yes,Dog,No,,No,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,Yes
+CH,208,Dik Oya,> 20,Female,36 - 45,Estate worker,Primary education,4,No,Yes,Yes,"Dog, Chicken",No,,No,Yes,No,No,No,No,Yes,No,No,Yes,No,Yes
+CH,264,Dik Oya,> 20,Female,> 55,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,259,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,2,Yes,Yes,No,,No,,No,No,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,267,Dik Oya,10 to 20,Female,36 - 45,Estate worker,Secondary education,1,Yes,Yes,Yes,Other,No,,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes
+CH,217,Dik Oya,10 to 20,Female,36 - 45,Estate worker,Primary education,4,Yes,Yes,Yes,Goat,No,,No,No,No,Yes,No,No,Yes,No,Yes,Yes,No,No
+CH,247,Dik Oya,10 to 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,227,Dik Oya,> 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,Yes,"Dog, Chicken",No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,246,Dik Oya,10 to 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,245,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,2,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No,Yes
+CH,214,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,2,Yes,No,No,,No,,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes
+CH,213,Dik Oya,> 20,Female,36 - 45,Estate worker,Secondary education,2,Yes,No,Yes,Chicken,No,,No,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,211,Dik Oya,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,No,No,No,No,No,Yes,Yes,No,Yes,Yes,No,Yes
+CH,251,Dik Oya,10 to 20,Male,26 - 35,Estate worker,No formal education,2,No,Yes,Yes,Goat,No,,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,No
+CH,266,Dik Oya,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Chicken,No,,No,No,No,Yes,No,Yes,Yes,No,No,Yes,No,Yes
+CH,244,Dik Oya,10 to 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,210,Dik Oya,> 20,Male,46 - 55,Estate worker,Secondary education,2,Yes,Yes,Yes,Chicken,No,,Yes,No,No,No,Yes,Yes,Yes,No,No,Yes,No,Yes
+CH,209,Dik Oya,> 20,Male,46 - 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Other,No,,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No
+CH,265,Dik Oya,> 20,Female,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,"Dog, Chicken",Yes,Chicken,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes
+CH,263,Dik Oya,> 20,Female,36 - 45,Estate worker,Primary education,4,Yes,Yes,Yes,"Dog, Chicken",Yes,Chicken,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,215,Dik Oya,> 20,Male,46 - 55,Estate worker,Primary education,1,Yes,Yes,Yes,Dog,No,,No,No,No,No,No,No,Yes,No,No,Yes,No,Yes
+CH,248,Dik Oya,> 20,Male,> 55,Estate worker,Secondary education,1,Yes,Yes,Yes,Cattle,No,,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No
+CH,240,Dik Oya,> 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,Yes,Dog,No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,250,Dik Oya,> 20,Male,18 - 25,Estate worker,No formal education,2,No,Yes,Yes,"Dog, Goat",No,,Yes,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes
+CH,102,Venture,> 20,Female,> 55,Estate worker,Primary education,4,No,Yes,Yes,"Dog, Chicken",No,,No,Yes,No,No,No,No,No,No,No,No,Yes,No
+CH,103,Venture,10 to 20,Female,36 - 45,Estate worker,No formal education,4,No,Yes,No,,Yes,Dog,No,No,Yes,No,No,No,No,Yes,No,No,Yes,No
+CH,104,Venture,> 20,Female,36 - 45,Estate worker,No formal education,2,No,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,No,Yes,No,No,No,Yes,No
+CH,101,Venture,10 to 20,Female,18 - 25,Student,Tertiary education,4,Yes,No,Yes,Dog,No,,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Yes,No
+CH,60,Venture,10 to 20,Female,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,64,Venture,> 20,Male,46 - 55,Estate worker,No formal education,4,No,Yes,Yes,"Dog, Chicken, Cattle, Other",No,,No,No,Yes,No,No,Yes,Yes,Yes,No,No,No,Yes
+CH,61,Venture,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken, Goat, Cattle",Yes,Dog,Yes,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Yes,No
+CH,139,Venture,> 20,Female,> 55,Estate worker,Secondary education,2,No,Yes,Yes,Chicken,No,,No,Yes,Yes,No,No,No,Yes,No,No,Yes,Yes,No
+CH,138,Venture,> 20,Female,46 - 55,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No
+CH,134,Venture,> 20,Female,> 55,Estate worker,Secondary education,4,No,No,No,,No,,No,No,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CH,155,Venture,> 20,Female,> 55,Estate worker,No formal education,4,Yes,No,Yes,Dog,No,,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,117,Venture,< 10,Female,26 - 35,Estate worker,Secondary education,4,No,No,Yes,"Chicken, Cattle",No,,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No
+CH,167,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,Yes,No
+CH,163,Venture,> 20,Female,26 - 35,Estate worker,Secondary education,2,No,Yes,Yes,Dog,Yes,Dog,Yes,Yes,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,105,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,2,No,Yes,No,,No,,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Yes,No
+CH,165,Venture,> 20,Female,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,164,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,Yes,Yes,Dog,Yes,Dog,No,Yes,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CH,156,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,No,No,Yes,Yes,No,No,Yes,No,No,Yes,No,No
+CH,148,Venture,10 to 20,Female,36 - 45,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CH,147,Venture,> 20,Female,18 - 25,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken",Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,No,No
+CH,146,Venture,> 20,Female,36 - 45,Estate worker,No formal education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,No,Yes,No,No,Yes,No,No
+CH,158,Venture,> 20,Female,46 - 55,Estate worker,Secondary education,2,No,Yes,Yes,Dog,No,,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,No
+CH,140,Venture,> 20,Male,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,Chicken,No,,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Yes,No
+CH,154,Venture,> 20,Female,46 - 55,Estate worker,Primary education,2,Yes,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,142,Venture,10 to 20,Female,26 - 35,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,162,Venture,> 20,Female,> 55,Estate worker,Secondary education,4,No,Yes,Yes,"Dog, Chicken, Cattle",No,,Yes,No,Yes,No,No,No,Yes,No,No,Yes,No,No
+CH,157,Venture,10 to 20,Female,36 - 45,Estate worker,Secondary education,2,No,Yes,Yes,"Dog, Chicken, Cattle",No,,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Yes,No
+CH,161,Venture,> 20,Female,46 - 55,Estate worker,Tertiary education,4,Yes,Yes,No,,No,,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No,No
+CH,160,Venture,> 20,Female,36 - 45,Estate worker,Tertiary education,4,Yes,Yes,No,,No,,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No,No
+CH,166,Venture,< 10,Female,26 - 35,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,No,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,159,Venture,10 to 20,Female,36 - 45,Estate worker,Secondary education,2,No,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,120,Venture,< 10,Female,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,"Dog, Chicken",Yes,,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No
+CH,118,Venture,> 20,Male,46 - 55,Estate worker,Secondary education,4,Yes,Yes,No,,No,,No,No,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No
+CH,125,Venture,> 20,Male,46 - 55,Estate worker,No formal education,4,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No
+CH,108,Venture,> 20,Male,> 55,Estate worker,No formal education,4,No,No,No,,No,,No,No,Yes,No,No,No,No,Yes,No,Yes,No,Yes
+CH,151,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,No,Yes,Dog,Yes,Dog,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,149,Venture,> 20,Female,46 - 55,Estate worker,Primary education,4,No,No,Yes,"Dog, Chicken",Yes,,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,150,Venture,> 20,Female,46 - 55,Estate worker,Primary education,4,No,No,No,,No,,No,No,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CH,152,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,4,No,No,No,,No,,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,153,Venture,> 20,Female,46 - 55,Estate worker,Primary education,4,No,No,No,,No,,No,No,No,No,No,Yes,Yes,No,No,Yes,No,Yes
+CH,141,Venture,> 20,Female,46 - 55,Estate worker,Primary education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,130,Venture,> 20,Male,36 - 45,Estate worker,Secondary education,2,No,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No
+CH,129,Venture,> 20,Male,> 55,Estate worker,Secondary education,2,No,Yes,Yes,"Dog, Chicken, Cattle",Yes,Dog,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No
+CH,128,Venture,10 to 20,Female,18 - 25,Estate worker,Secondary education,4,Yes,No,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No
+CH,127,Venture,> 20,Male,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken, Goat",No,,Yes,No,Yes,No,No,Yes,No,No,No,No,Yes,No
+CH,124,Venture,> 20,Male,46 - 55,Estate worker,No formal education,2,Yes,Yes,Yes,Dog,No,,Yes,No,No,No,No,Yes,No,No,No,No,No,No
+CH,123,Venture,> 20,Female,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No
+CH,122,Venture,> 20,Male,36 - 45,Estate worker,Secondary education,4,No,Yes,No,,No,,No,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No
+CH,121,Venture,> 20,Male,> 55,Estate worker,Secondary education,2,Yes,Yes,Yes,Dog,No,,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,Yes
+CH,126,Venture,> 20,Female,36 - 45,Estate worker,Secondary education,2,Yes,Yes,No,,No,,No,No,No,No,No,Yes,Yes,No,No,Yes,No,No
+CH,119,Venture,> 20,Male,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,"Chicken, Goat",No,,Yes,No,No,No,No,Yes,No,No,No,Yes,No,No
+CH,107,Venture,> 20,Female,> 55,Estate worker,Primary education,4,No,Yes,No,,No,,No,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes
+CH,116,Venture,> 20,Male,26 - 35,Estate worker,Secondary education,2,Yes,Yes,Yes,"Chicken, Goat",No,,No,No,No,Yes,Yes,No,Yes,No,No,Yes,No,No
+CH,110,Venture,> 20,Male,> 55,Estate worker,No formal education,4,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,Yes
+CH,106,Venture,> 20,Male,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,Dog,Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,111,Venture,> 20,Male,36 - 45,Estate worker,No formal education,4,Yes,Yes,Yes,"Goat, Cattle",No,,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,Yes
+CH,112,Venture,< 10,Male,26 - 35,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes
+CH,113,Venture,> 20,Female,36 - 45,Estate worker,Primary education,4,Yes,Yes,Yes,"Dog, Cattle, Other",No,,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,114,Venture,> 20,Female,46 - 55,Estate worker,No formal education,4,No,No,Yes,Goat,No,,Yes,No,Yes,Yes,No,No,No,No,No,Yes,Yes,Yes
+CH,115,Venture,> 20,Female,> 55,Estate worker,No formal education,4,No,Yes,Yes,"Dog, Chicken, Cattle",Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes
+CH,109,Venture,> 20,Male,46 - 55,Estate worker,No formal education,4,No,Yes,Yes,Dog,Yes,Dog,No,No,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes
+CH,137,Venture,> 20,Female,36 - 45,Estate worker,Primary education,4,No,No,No,,No,,No,No,Yes,No,No,No,Yes,No,No,Yes,No,Yes
+CH,133,Venture,10 to 20,Male,18 - 25,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken, Goat",Yes,Dog,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,No,Yes
+ES,301,Morning Site,> 20,Female,46 - 55,Estate worker,Primary education,4,No,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,No,No,No,No,Yes,No,No
+ES,302,Morning Site,> 20,Male,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,No,No,No,No,Yes,No,No
+ES,303,Morning Site,> 20,Female,26 - 35,Estate worker,Secondary education,4,No,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,No,No,No,No,Yes,No,No
+ES,304,Morning Site,> 20,Male,18 - 25,Estate worker,Primary education,4,No,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,No
+ES,321,Morning Site,> 20,Male,> 55,Estate worker,Primary education,3,Yes,Yes,Yes,Dog,No,,No,No,Yes,No,No,No,Yes,No,No,No,No,No
+ES,322,Morning Site,> 20,Male,36 - 45,Estate worker,Secondary education,4,Yes,No,Yes,"Dog, Chicken",No,,No,No,Yes,No,No,No,Yes,No,No,No,No,No
+ES,320,Morning Site,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No
+ES,319,Morning Site,> 20,Male,46 - 55,Estate worker,Secondary education,2,No,Yes,No,,No,,No,No,Yes,No,No,No,No,No,No,No,No,No
+ES,357,Morning Site,> 20,Male,46 - 55,Estate worker,Primary education,Don't know,Yes,Yes,No,,No,,No,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No
+ES,347,Morning Site,> 20,Male,> 55,Estate worker,Secondary education,Don't know,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No
+ES,373,Morning Site,> 20,Male,46 - 55,Estate worker,Primary education,3,No,Yes,Yes,Dog,No,,No,No,No,No,No,No,No,No,No,Yes,No,No
+ES,345,Morning Site,> 20,Female,36 - 45,Estate worker,No formal education,Don't know,No,No,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,355,Morning Site,> 20,Male,46 - 55,Estate worker,No formal education,Don't know,Yes,Yes,Yes,Dog,No,,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,No
+ES,328,Morning Site,> 20,Male,36 - 45,Estate worker,No formal education,Don't know,Yes,Yes,Yes,Dog,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,327,Morning Site,> 20,Male,46 - 55,Estate worker,No formal education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,326,Morning Site,< 10,Male,> 55,Estate worker,No formal education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,325,Morning Site,> 20,Male,46 - 55,Estate worker,No formal education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,356,Morning Site,> 20,Male,36 - 45,Estate worker,No formal education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,354,Morning Site,> 20,Male,36 - 45,Estate worker,No formal education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,353,Morning Site,10 to 20,Male,46 - 55,Estate worker,No formal education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,344,Morning Site,> 20,Male,36 - 45,Estate worker,Primary education,Don't know,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,348,Morning Site,> 20,Female,18 - 25,Estate worker,Secondary education,Don't know,No,No,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,351,Morning Site,> 20,Male,36 - 45,Estate worker,No formal education,Don't know,No,No,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,350,Morning Site,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,Dog,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,352,Morning Site,> 20,Male,> 55,Estate worker,No formal education,Don't know,Yes,Yes,Yes,,No,,No,No,Yes,No,No,No,No,No,No,No,No,No
+ES,369,Morning Site,> 20,Female,> 55,Estate worker,No formal education,Don't know,No,No,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,346,Morning Site,10 to 20,Female,> 55,Estate worker,No formal education,Don't know,Yes,No,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,396,Morning Site,> 20,Male,> 55,Estate worker,Secondary education,4,Yes,Yes,Yes,"Dog, Chicken",Yes,Dog,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No
+ES,397,Morning Site,< 10,Male,46 - 55,Estate worker,Primary education,4,Yes,Yes,No,,No,,No,No,Yes,No,No,Yes,No,No,No,No,No,No
+ES,398,Morning Site,> 20,Male,> 55,Estate worker,Primary education,4,Yes,Yes,No,,No,,No,No,No,No,No,Yes,No,No,No,No,No,No
+ES,399,Morning Site,> 20,Female,46 - 55,Estate worker,Primary education,4,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
+ES,400,Morning Site,> 20,Male,> 55,Estate worker,Primary education,4,Yes,Yes,No,,No,,No,No,No,No,No,No,No,No,No,No,No,No
