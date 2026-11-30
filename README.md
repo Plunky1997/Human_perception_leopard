@@ -53,7 +53,7 @@ Human-wildlife interactions in biodiversity-rich landscapes present critical con
   * [Figure_1.png](./Figures/Figure_1.png) Figure 1
   * [Figure_2.jpg](./Figures/Figure_2.jpg) Figure 2
   * [Figure_3.png](./Figures/Figure_3.png) Figure 3
-
+  * [Figure_4.jpg](./Figures/Figure_4.png) Figure 4
 ---
 ## RData: Workspace environment of the analysis
 
