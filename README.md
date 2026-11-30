@@ -2,7 +2,7 @@
 
 ### R. Navoda S. De Zoysa, Vimukthi R. Gunasekara, T. Saminda P. Fernando, Madura De Silva, M. R. Wijesinghe
 
-### [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22924897-blue.svg)](https://doi.org/10.5281/zenodo.22924897)
+### [![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.24700031-blue.svg)](https://doi.org/10.5281/zenodo.24700031)
 __________________________________________________________________________________________________________________________________________
 
 ## Abstract
